@@ -1,0 +1,21 @@
+﻿id_consulta,data_consulta,paciente,tipo_plano,medico,especialidade,status_consulta,valor_consulta,status_pagamento,dias_atraso,metodo_pagamento
+1,2026-03-07,Ana Beatriz Silva,Particular,Juliana Moura,Ortopedia,Realizada,260.0,Pago,0,Pix
+2,2026-03-13,Bruno Oliveira Lima,Convênio X,Ricardo Tavares,Ginecologia,Realizada,172.8,Pago,3,Cartão
+3,2026-03-19,Carla Mendes Souza,Convênio Y,Camila Dantas,Neurologia,Realizada,208.0,Pendente,18,Pix
+4,2026-03-25,Diego Santos Rocha,Particular,André Queiroz,Endocrinologia,Realizada,250.0,Pago,1,Dinheiro
+5,2026-03-31,Eduarda Alves Costa,Convênio X,Fernanda Braga,Oftalmologia,Cancelada,165.6,Pago,7,Cartão
+6,2026-04-06,Felipe Gomes Araújo,Convênio Y,Gustavo Paes,Psiquiatria,Faltou,195.0,Pendente,35,Pix
+7,2026-04-12,Gabriela Nunes Melo,Particular,Larissa Coutinho,Clínica Geral,Realizada,180.0,Pago,0,Pix
+8,2026-04-18,Henrique Barros Dias,Convênio X,Eduardo Sales,Gastroenterologia,Realizada,194.4,Pago,12,Cartão
+9,2026-04-24,Isabela Freire Ramos,Convênio Y,Bianca Nóbrega,Urologia,Agendada,169.0,Cancelado,0,Dinheiro
+10,2026-04-30,João Pedro Martins,Particular,Rafael Torres,Reumatologia,Realizada,290.0,Pago,2,Pix
+11,2026-05-06,Karina Lopes Vieira,Convênio X,Mônica Cavalcanti,Pneumologia,Faltou,194.4,Pendente,28,Cartão
+12,2026-05-12,Lucas Ferreira Pinto,Convênio Y,Sérgio Lins,Nutrologia,Realizada,136.5,Pago,5,Pix
+13,2026-05-18,Mariana Castro Leal,Particular,Marcos Almeida,Cardiologia,Realizada,280.0,Pago,0,Dinheiro
+14,2026-05-24,Nicolas Ribeiro Sá,Convênio X,Renata Farias,Dermatologia,Cancelada,158.4,Pendente,22,Cartão
+15,2026-05-30,Patrícia Monteiro Luz,Convênio Y,Paulo Henrique,Pediatria,Realizada,130.0,Pago,4,Pix
+16,2026-06-05,Ana Beatriz Silva,Particular,Juliana Moura,Ortopedia,Realizada,260.0,Pago,0,Pix
+17,2026-06-11,Bruno Oliveira Lima,Convênio X,Ricardo Tavares,Ginecologia,Realizada,172.8,Pago,9,Cartão
+18,2026-06-17,Carla Mendes Souza,Convênio Y,Camila Dantas,Neurologia,Faltou,208.0,Pendente,40,Pix
+19,2026-06-23,Diego Santos Rocha,Particular,André Queiroz,Endocrinologia,Realizada,250.0,Pago,1,Dinheiro
+20,2026-06-29,Eduarda Alves Costa,Convênio X,Fernanda Braga,Oftalmologia,Agendada,165.6,Pendente,31,Cartão

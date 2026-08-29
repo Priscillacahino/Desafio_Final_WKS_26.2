@@ -1,0 +1,21 @@
+﻿id_pagamento,id_paciente,tipo_plano,valor,status_pagamento,dias_atraso,atraso_medio_pagamento,numero_atrasos,risco_inadimplencia
+1,1,Particular,260.0,Pago,0,0.0,0,Baixo
+2,2,Convênio X,172.8,Pago,3,3.0,1,Baixo
+3,3,Convênio Y,208.0,Pendente,18,18.0,2,Alto
+4,4,Particular,250.0,Pago,1,1.0,1,Baixo
+5,5,Convênio X,165.6,Pago,7,7.0,1,Baixo
+6,6,Convênio Y,195.0,Pendente,35,35.0,2,Alto
+7,7,Particular,180.0,Pago,0,0.0,0,Baixo
+8,8,Convênio X,194.4,Pago,12,12.0,1,Médio
+9,9,Convênio Y,169.0,Cancelado,0,0.0,1,Baixo
+10,10,Particular,290.0,Pago,2,2.0,1,Baixo
+11,11,Convênio X,194.4,Pendente,28,28.0,2,Alto
+12,12,Convênio Y,136.5,Pago,5,5.0,1,Baixo
+13,13,Particular,280.0,Pago,0,0.0,0,Baixo
+14,14,Convênio X,158.4,Pendente,22,22.0,2,Alto
+15,15,Convênio Y,130.0,Pago,4,4.0,1,Baixo
+16,1,Particular,260.0,Pago,0,0.0,0,Baixo
+17,2,Convênio X,172.8,Pago,9,9.0,1,Médio
+18,3,Convênio Y,208.0,Pendente,40,40.0,2,Alto
+19,4,Particular,250.0,Pago,1,1.0,1,Baixo
+20,5,Convênio X,165.6,Pendente,31,31.0,2,Alto

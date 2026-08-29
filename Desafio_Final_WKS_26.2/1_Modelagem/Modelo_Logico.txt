@@ -1,0 +1,18 @@
+MODELO LÓGICO - CLÍNICACARE
+
+O modelo foi organizado para separar cadastro, atendimento clínico e faturamento. A relação N:N entre médicos e especialidades foi resolvida pela tabela medico_especialidade.
+
+PACIENTES (id_paciente PK, nome_completo, cpf UNIQUE, data_nascimento, genero, endereco, telefone, email UNIQUE, tipo_plano, data_cadastro)
+MÉDICOS (id_medico PK, nome_completo, crm UNIQUE, telefone, email UNIQUE, status_medico, horario_base, data_cadastro)
+ESPECIALIDADES (id_especialidade PK, nome UNIQUE, descricao, valor_referencia, duracao_minutos, setor, status_especialidade, data_cadastro)
+MEDICO_ESPECIALIDADE (id_medico_especialidade PK, id_medico FK, id_especialidade FK, data_inicio, principal, tipo_vinculo, status_vinculo, observacao)
+CONSULTAS (id_consulta PK, id_paciente FK, id_medico FK, id_especialidade FK, data_consulta, hora_consulta, status_consulta, valor_consulta, modalidade, observacao)
+PRONTUÁRIOS (id_prontuario PK, id_consulta FK UNIQUE, id_paciente FK, id_medico FK, data_registro, anotacoes, diagnostico, conduta, alergias, observacao)
+PRESCRIÇÕES (id_prescricao PK, id_prontuario FK, id_paciente FK, id_medico FK, medicamento, dosagem, frequencia, duracao, data_prescricao, orientacoes)
+PAGAMENTOS (id_pagamento PK, id_consulta FK, id_paciente FK, valor, data_vencimento, data_pagamento, metodo, status_pagamento, dias_atraso, observacao)
+
+CARDINALIDADES
+Paciente 1:N Consulta | Médico 1:N Consulta | Especialidade 1:N Consulta
+Médico N:N Especialidade, resolvido por Medico_Especialidade
+Consulta 1:0..1 Prontuário | Prontuário 1:N Prescrição
+Paciente 1:N Pagamento | Consulta 1:1 Pagamento
