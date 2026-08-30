@@ -1,12 +1,10 @@
-# Desafio Final WKS 26.2 - ClínicaCare
+Desafio Final WKS 26.2 - ClínicaCare
 
 ## Sobre o projeto
 
 Este projeto foi desenvolvido como desafio final do Workshop de Dados 2026.2. A proposta foi simular a organização dos dados de uma clínica de saúde, passando por modelagem de banco de dados, SQL, análise com Python, Machine Learning e visualização no Power BI.
 
 No módulo de Machine Learning escolhi o **Tema 2: Análise de Risco de Inadimplência**. A ideia foi observar o histórico de pagamentos e usar informações como dias de atraso, quantidade de atrasos e tipo de plano para classificar o risco em **Baixo, Médio ou Alto**.
-
-> Observação: todos os dados deste repositório são fictícios e foram criados apenas para fins acadêmicos.
 
 ## Estrutura
 
