@@ -1,6 +1,11 @@
 *Desafio_Final_WKS_26.2*
 # 📊 ClínicaCare — Análise de Dados e Risco de Inadimplência
 
+<p align="center">
+
+</p><img width="1672" height="941" alt="ChatGPT Image 1 de set  de 2026, 11_53_08" src="https://github.com/user-attachments/assets/efce9e74-58cf-41e0-aa41-e2de589308ca" />
+
+
 Projeto desenvolvido como desafio final de workshop, simulando o cenário de uma clínica de saúde que precisa organizar e analisar seus dados.
 
 O projeto reúne etapas de modelagem de banco de dados, SQL, análise com Python, Machine Learning e visualização de dados no Power BI.
